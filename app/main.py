@@ -1,9 +1,11 @@
 import spacy
 from fastapi import FastAPI, HTTPException, Query
 from pydantic import BaseModel
+from app.assignment5 import router as assignment5_router
 from app.bigram_model import BigramModel
 
 app = FastAPI()
+app.include_router(assignment5_router)
 
 # Sample corpus for the bigram model
 corpus = [

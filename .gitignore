@@ -195,3 +195,6 @@ student_code/students.csv
 backups/
 
 /.venv-a4/
+
+/models/module9_gpt2_qa/
+/models/assignment5_gpt2_rl/
